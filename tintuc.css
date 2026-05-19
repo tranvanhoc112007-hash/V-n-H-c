@@ -1,0 +1,149 @@
+/* Style cho phần giới thiệu */
+.intro-container {
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px auto;
+    max-width: 1200px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.intro-content h1 {
+    color: #ff4757;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.intro-content p {
+    color: #4f4f4f;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+}
+
+.intro-badges {
+    margin-bottom: 25px;
+}
+
+.intro-badges span {
+    background-color: #ffffff;
+    color: #ff4757;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin: 5px;
+    display: inline-block;
+    border: 1px solid #ffccd5;
+}
+
+.btn-explore {
+    display: inline-block;
+    background-color: #ff4757;
+    color: white !important;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none !important;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 71, 87, 0.3);
+}
+
+.btn-explore:hover {
+    background-color: #e84118;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(255, 71, 87, 0.4);
+}
+
+/* Tương thích điện thoại */
+@media (max-width: 768px) {
+    .intro-content h1 {
+        font-size: 1.8rem;
+    }
+    .intro-content p {
+        font-size: 1rem;
+    }
+}
+/* Style giới thiệu kiểu câu chuyện thương hiệu */
+.about-us-container {
+    max-width: 900px; /* Thu nhỏ chiều rộng lại giống trang Starbucks để dễ đọc */
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif; /* Sử dụng font basic, hiện đại */
+    line-height: 1.8;
+    color: #000000;
+}
+
+.about-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.about-lead {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Bố cục ảnh một bên, chữ một bên trên PC */
+.about-content-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px; /* Bo góc nhẹ giống ảnh của Starbucks */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.about-text-side {
+    flex: 1.5;
+    font-size: 1.05rem;
+    color: #333;
+}
+
+.about-text-side p {
+    margin-bottom: 20px;
+}
+
+/* Các đoạn chữ nhấn mạnh */
+.highlight-connect {
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.green-highlight {
+    color: #00704a; /* Màu xanh lá đặc trưng tạo điểm nhấn sạch/an toàn */
+    font-weight: bold;
+    border-bottom: 2px solid #00704a;
+}
+
+/* Tự động chuyển thành 1 cột dọc khi xem trên điện thoại */
+@media (max-width: 768px) {
+    .about-content-layout {
+        flex-direction: column;
+    }
+    .about-title {
+        font-size: 1.8rem;
+    }
+    .about-lead {
+        font-size: 1.1rem;
+    }
+}
